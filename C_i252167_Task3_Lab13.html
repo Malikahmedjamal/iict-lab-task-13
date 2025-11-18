@@ -1,0 +1,40 @@
+<!-- Ahmed Jamal | i252167 | Section E -->
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>interactive students</title></head>
+<body>
+<h1 style="text-align:center">Students - interact</h1>
+
+<table id="t" style="width:90%; margin:auto; border-collapse:collapse;" border=1>
+<thead>
+<tr><th style="background:#222;color:#fff;padding:8px">ID</th><th style="background:#222;color:#fff;padding:8px">Name</th><th style="background:#222;color:#fff;padding:8px">Age</th><th style="background:#222;color:#fff;padding:8px">G</th><th style="background:#222;color:#fff;padding:8px">Marks</th><th style="background:#222;color:#fff;padding:8px">City</th></tr>
+</thead>
+<tbody id="student-body">
+<tr><td>i252167-01</td><td>Bilal</td><td style="text-align:center">19</td><td style="text-align:center">M</td><td style="text-align:center">76</td><td>Islamabad</td></tr>
+<tr><td>i252167-02</td><td>Hira</td><td style="text-align:center">18</td><td style="text-align:center">F</td><td style="text-align:center">82</td><td>Rawalpindi</td></tr>
+<tr><td>i252167-03</td><td>Ammar</td><td style="text-align:center">20</td><td style="text-align:center">M</td><td style="text-align:center">69</td><td>Gujranwala</td></tr>
+<tr><td>i252167-04</td><td>Sana</td><td style="text-align:center">18</td><td style="text-align:center">F</td><td style="text-align:center">91</td><td>Faisalabad</td></tr>
+<tr><td>i252167-05</td><td>Usman</td><td style="text-align:center">21</td><td style="text-align:center">M</td><td style="text-align:center">74</td><td>Lahore</td></tr>
+</tbody>
+</table>
+
+<div style="text-align:center; margin-top:12px;">
+<button onclick="showStudentInfo()">Show Student Info</button>
+<button onclick="showLabInfo()">Show Lab Info</button>
+<button onclick="addRandomStudent()">Add Row</button>
+</div>
+
+<script>
+function showStudentInfo(){ console.log('showing'); alert('this page shows student records'); }
+function showLabInfo(){ alert('lab13 - html css js'); }
+function addRandomStudent(){
+  var t=document.getElementById('student-body');
+  var r=document.createElement('tr');
+  r.innerHTML = '<td>i252167-'+(6+Math.floor(Math.random()*90))+'</td><td>Student'+Math.floor(Math.random()*20)+'</td><td style="text-align:center">18</td><td style="text-align:center">M</td><td style="text-align:center">70</td><td>CityX</td>';
+  t.appendChild(r);
+  alert('added'); // simple feedback
+}
+</script>
+
+</body>
+</html>
